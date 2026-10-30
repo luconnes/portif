@@ -33,7 +33,7 @@ export default function Projects(){
                 <Link href="/Projetos/pokebolsa" className="project-card">
                     <h3>PokeBolsa</h3>
                     <p>
-                        Dispositivo interativo baseado em Arduino com feedback tátil, visual e sonoro voltado para acessibilidade.
+                        Marketplace para negociação, compra e venda de cartas colecionáveis de Pokémon, com integração de dados oficiais.
                     </p>
                 </Link>
 
