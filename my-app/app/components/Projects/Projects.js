@@ -10,9 +10,9 @@ export default function Projects(){
             <div className="projects-grid">
 
                 <Link href="/Projetos/educore-rm" className="project-card">
-                    <h3>EduCore RM — Núcleo Acadêmico, Financeiro e Integrador (ERP)</h3>
+                    <h3>EduCore RM</h3>
                     <p>
-                        Simulador de núcleo de ERP educacional inspirado no TOTVS RM. Modelagem relacional no SQL Server (T-SQL) com Triggers de apuração automática de notas/faltas, Stored Procedures transacionais, trilha de auditoria (LGPD), controle de acesso (RBAC), Views analíticas (Cubos), integração idempotente via JSON em Python (pyodbc) e interface web em Streamlit.
+                        Simulador de ERP educacional em SQL Server e Python para gestão acadêmica, financeira e integração de dados.
                     </p>
                 </Link>
 

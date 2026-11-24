@@ -2,9 +2,9 @@ import React from "react";
 
 export const eduCoreRmData = {
   banner: null,
-  title: "EduCore RM — Núcleo Acadêmico, Financeiro e Integrador (ERP)",
+  title: "EduCore RM",
   description:
-    "Simulador de núcleo de ERP educacional inspirado no TOTVS RM. Modelagem relacional no SQL Server (T-SQL) com Triggers de apuração automática de notas/faltas, Stored Procedures transacionais, trilha de auditoria (LGPD), controle de acesso (RBAC), Views analíticas (Cubos), integração idempotente via JSON em Python (pyodbc) e interface web em Streamlit.",
+    "Simulador de núcleo de ERP educacional inspirado no TOTVS RM, com modelagem relacional em SQL Server (T-SQL), auditoria LGPD, integração em Python e interface em Streamlit.",
   links: {
     github: "https://github.com/luconnes/educore-rm-sql-integracao",
     demo: null,
